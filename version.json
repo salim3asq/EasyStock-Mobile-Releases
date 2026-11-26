@@ -1,8 +1,8 @@
 {
-  "version": "1.0.2",
-  "build_number": 3,
+  "version": "1.0.3",
+  "build_number": 4,
   "force_update": true,
-  "apk_url": "https://github.com/salim3asq/EasyStock-Mobile-Releases/releases/download/v1.0.2/EasyStock-v1.0.2.apk",
+  "apk_url": "https://github.com/salim3asq/EasyStock-Mobile-Releases/releases/download/v1.0.3/EasyStock-v1.0.3.apk",
   "changelog_ar": "مشاركة فاتورة وتسديد وسجل زبون\nتحسين الطباعة الحرارية بالعربية\nإضافة إدارة الأصناف",
   "changelog_fr": "Partage de factures et reçus\nAmélioration de l'impression thermique arabe\nGestion des catégories"
 }
