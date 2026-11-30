@@ -1,8 +1,8 @@
 {
-  "version": "1.0.4",
-  "build_number": 5,
+  "version": "1.0.5",
+  "build_number": 6,
   "force_update": true,
-  "apk_url": "https://github.com/salim3asq/EasyStock-Mobile-Releases/releases/download/v1.0.4/EasyStock-v1.0.4.apk",
-  "changelog_ar": "طباعة بطاقات الباركود والأسعار\nتحسين استقرار الاتصال بالشبكة\nإضافة جرد المخزون والزكاة",
-  "changelog_fr": "Impression des codes-barres et prix\nConnexion réseau plus stable\nInventaire du stock et calcul de la Zakat"
+  "apk_url": "https://github.com/salim3asq/EasyStock-Mobile-Releases/releases/download/v1.0.5/EasyStock-v1.0.5.apk",
+  "changelog_ar": "تصميم جديد لشاشة البيع بالصور والأصناف\nدعم السلات المتعددة وتفعيل TVA (19%)\nتحسين تنسيق الأسعار ورفع زر مسح الباركود",
+  "changelog_fr": "Nouvel écran de vente avec photos et catégories\nMulti-paniers et TVA en pourcentage (19%)\nCorrection des prix en arabe et du bouton scan"
 }
