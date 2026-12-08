@@ -1,8 +1,8 @@
 {
-  "version": "1.0.6",
-  "build_number": 7,
+  "version": "1.0.8",
+  "build_number": 9,
   "force_update": true,
-  "apk_url": "https://github.com/salim3asq/EasyStock-Mobile-Releases/releases/download/v1.0.6/EasyStock-v1.0.6.apk",
-  "changelog_ar": "تحسين عرض صور المنتجات وإشعار المسح في البيع\nمسح عدة باركودات واستيراد فواتير الشراء بالذكاء الاصطناعي\nإضافة تقارير العملاء والموردين مع الطباعة",
-  "changelog_fr": "Meilleur affichage photos et alerte scan en vente\nMulti-codes-barres et import factures achat par IA\nRapports clients et fournisseurs avec impression"
+  "apk_url": "https://github.com/salim3asq/EasyStock-Mobile-Releases/releases/download/v1.0.8/app-release.apk",
+  "changelog_ar": "نقل اختيار الزبون إلى أعلى شاشة نقطة البيع قبل اختيار المنتج\nإضافة إمكانية طباعة وإرسال فواتير المبيعات (معاينة ومشاركة)",
+  "changelog_fr": "Déplacement du choix client en haut de l'écran caisse avant les produits\nAjout de l'impression et de l'envoi des factures de vente (aperçu et partage)"
 }
