@@ -1,8 +1,8 @@
 {
-  "version": "1.0.8",
-  "build_number": 9,
+  "version": "1.0.9",
+  "build_number": 10,
   "force_update": true,
-  "apk_url": "https://github.com/salim3asq/EasyStock-Mobile-Releases/releases/download/v1.0.8/app-release.apk",
-  "changelog_ar": "نقل اختيار الزبون إلى أعلى شاشة نقطة البيع قبل اختيار المنتج\nإضافة إمكانية طباعة وإرسال فواتير المبيعات (معاينة ومشاركة)",
-  "changelog_fr": "Déplacement du choix client en haut de l'écran caisse avant les produits\nAjout de l'impression et de l'envoi des factures de vente (aperçu et partage)"
+  "apk_url": "https://github.com/salim3asq/EasyStock-Mobile-Releases/releases/download/v1.0.9/app-release.apk",
+  "changelog_ar": "ميزة جديدة: تضمين إجمالي الديون المستحقة تلقائياً عند طباعة الفاتورة.",
+  "changelog_fr": "Nouveau : intégration automatique du solde total des dettes à l'impression de la facture."
 }
